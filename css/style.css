@@ -334,3 +334,62 @@ footer a:hover {
   font-size: 13px;
   color: #777;
 }
+
+/* Header: centre the nav block on tablet/desktop only */
+@media (min-width: 768px) {
+  header .navbar > .container-fluid {
+    display: table;
+  }
+}
+
+.global-header .block p.home-subtitle {
+  font-size: 26px;
+}
+
+.churabana-photo {
+  float: right;
+}
+
+/* Phones and small tablets */
+@media (max-width: 767px) {
+  /* Logo and menu button on one row */
+  header {
+    padding: 10px 0;
+  }
+  header .navbar-brand {
+    padding: 12px 15px;
+    height: auto;
+  }
+  header .navbar-brand img {
+    width: 220px;
+    height: auto;
+  }
+  header .navbar-default .navbar-toggle {
+    margin-top: 12px;
+    margin-bottom: 0;
+  }
+  /* Fixed backgrounds don't work on phones (and iOS ignores them) */
+  .global-header,
+  #contact-header,
+  #churabana-header,
+  #crayon-header {
+    background-attachment: scroll;
+    background-position: center;
+    padding-top: 80px;
+    padding-bottom: 60px;
+  }
+  .churabana-photo {
+    float: none;
+    display: block;
+    margin: 0 auto 25px;
+  }
+}
+
+@media (max-width: 499px) {
+  .image_heading {
+    font-size: 28px;
+  }
+  .global-header .block p.home-subtitle {
+    font-size: 18px;
+  }
+}
