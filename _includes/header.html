@@ -1,19 +1,15 @@
-<!-- Dev Start -->
 {% if jekyll.environment == 'stage' %}
-<div style="font-size: larger;color: red;font-weight: bolder;margin: auto;width: 50%;border: 3px solid green;padding: 10px;text-align: center;">
+<div class="dev-banner">
   This is a development version of the site.
 </div>
 {% endif %}
 
-<!-- Header Start -->
 <header>
   <div class="container">
     <div class="row">
       <div class="col-md-12">
-        <!-- header Nav Start -->
         <nav class="navbar navbar-default">
           <div class="container-fluid">
-            <!-- Brand and toggle get grouped for better mobile display -->
             <div class="navbar-header">
               <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav" aria-controls="main-nav" aria-expanded="false">
                 <span class="sr-only">メニュー</span>
@@ -31,12 +27,11 @@
                 <span>（10:00〜18:00）</span>
               </div>
             </div>
-            <div class="collapse navbar-collapse" style="float: right; text-align: right; margin-top: 6px;">
+            <div class="collapse navbar-collapse header-contact">
               <span>【連絡先】 <a href="tel:+819068584333">090-6858-4333</a></span><br>
               <span>【営業時間】10:00〜18:00</span><br>
               <span>※お電話が取れない場合は、折り返し致します。</span>
             </div>
-            <!-- Collect the nav links, forms, and other content for toggling -->
             <div class="collapse navbar-collapse" id="main-nav">
               <ul class="nav navbar-nav navbar-right">
                 <li {% if page.url == "/" %}class="active"{% endif %}><a href="{{ site.baseurl }}/">ホーム</a></li>
@@ -45,9 +40,9 @@
                 <li {% if page.url == "/contact/" %}class="active"{% endif %}><a href="{{ site.baseurl }}/contact">お問い合わせ</a></li>
               </ul>
             </div>
-          </div><!-- /.container-fluid -->
+          </div>
         </nav>
       </div>
     </div>
   </div>
-</header><!-- header close -->
+</header>
