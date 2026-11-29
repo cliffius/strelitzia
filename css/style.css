@@ -770,3 +770,18 @@ footer a:hover {
     margin-top:  -10px;
   }
 }
+
+/* Phone number shown under the logo on phones */
+.mobile-phone {
+  clear: both;
+  padding: 6px 15px 10px;
+  font-size: 16px;
+}
+.mobile-phone a {
+  font-weight: bold;
+  white-space: nowrap;
+}
+.mobile-phone span {
+  font-size: 13px;
+  color: #777;
+}
