@@ -4,9 +4,11 @@ h1, h2, h3 {
 }
 h1 { font-size: 2rem; color: #111; }
 h2 { font-size: 1.5rem; color: #333; }
-p {
-  font-size: 15px;
-  line-height: 28px;
+/* Type scale: body 16px, section headings 24px (20px on phones), subheadings 18px, notes 14px */
+body {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #333;
 }
 ul {
   padding: 0;
@@ -23,9 +25,8 @@ a:active {
   margin-bottom: 70px;
 }
 .section-title h2 {
-  text-transform: uppercase;
-  font-size: 28px;
-  font-weight: 600;
+  font-size: 24px;
+  font-weight: 700;
 }
 /* Red notice on the Netlify dev preview only */
 .dev-banner {
@@ -98,18 +99,13 @@ header .navbar-default .navbar-nav li a {
 }
 #intro .block h2 {
   padding-top: 35px;
-  line-height: 27px;
+  line-height: 1.4;
   margin: 0;
 }
 #intro .block p {
-  color: #595959;
   padding-top: 20px;
 }
 /* Homepage about text and teacher photo */
-.about-text {
-  font-size: 16px;
-  line-height: 1.8;
-}
 .about-text ul {
   padding-left: 1.2em;
   margin-bottom: 1.5em;
@@ -118,9 +114,10 @@ header .navbar-default .navbar-nav li a {
   margin: 2em 0;
 }
 .teacher-name {
-  margin-bottom: 1em;
-  font-size: 1.5em;
-  font-weight: bold;
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
 }
 .teacher-title {
   margin-bottom: 1em;
@@ -142,16 +139,13 @@ header .navbar-default .navbar-nav li a {
 **** CLASS PAGES *****
 **********************/
 .class-heading {
-  font-size: larger;
-  font-weight: bolder;
-}
-.class-text {
-  font-size: large;
+  font-size: 18px;
+  font-weight: 700;
 }
 .price-highlight {
   color: indianred;
-  font-size: x-large;
-  font-weight: bold;
+  font-size: 24px;
+  font-weight: 700;
 }
 .class-schedule {
   margin: 30px 0;
@@ -165,8 +159,8 @@ header .navbar-default .navbar-nav li a {
 }
 @media only screen and (max-width: 499px)  {
   #churabana_title_mobile {
-    font-size:large; 
-    font-weight:bolder; 
+    font-size: 20px;
+    font-weight: 700;
     padding-left:5%; 
     padding-right:5%; 
     margin-bottom:35px; 
@@ -174,7 +168,6 @@ header .navbar-default .navbar-nav li a {
   }
   #churabana_content,
   #CrayonContent {
-    font-size: 14px; 
     padding-left: 5%; 
     padding-right: 5%; 
     text-align: left;
@@ -185,8 +178,8 @@ header .navbar-default .navbar-nav li a {
 }
 @media only screen and (min-width: 500px)  {
   #churabana_title {
-    font-size:x-large; 
-    font-weight:bolder; 
+    font-size: 24px;
+    font-weight: 700;
     padding-left:5%; 
     padding-right:5%; 
     margin-bottom:15px; 
@@ -195,7 +188,6 @@ header .navbar-default .navbar-nav li a {
   }
   #churabana_content,
   #CrayonContent {
-    font-size: 16px; 
     padding-left: 22%; 
     padding-right: 22%; 
     text-align: left;
@@ -227,6 +219,7 @@ header .navbar-default .navbar-nav li a {
 }
 .address-block .note {
   display: block;
+  font-size: 14px;
   margin-left: 35px;
 }
 .address-block li i {
@@ -295,7 +288,7 @@ header .navbar-default .navbar-nav li a {
   margin: 0;
 }
 .global-header .block p {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 300;
   letter-spacing: 1px;
   word-spacing: 3px;
@@ -371,17 +364,9 @@ footer a:hover {
   text-decoration: underline;
 }
 
-@media screen and (max-width: 499px) {
-  #footer_address {
-    font-size: 13px;
-    margin-top:  -10px;
-  }
-}
-@media screen and (min-width: 500px) {
-  #footer_address {
-    font-size: 14px;
-    margin-top:  -10px;
-  }
+#footer_address {
+  font-size: 14px;
+  margin-top: -10px;
 }
 
 /* Phone number shown under the logo on phones */
@@ -402,6 +387,7 @@ footer a:hover {
 
 /* Opening hours and phone, top right on tablet/desktop */
 header .header-contact {
+  font-size: 14px;
   float: right;
   text-align: right;
   margin-top: 6px;
@@ -412,10 +398,6 @@ header .header-contact {
   header .navbar > .container-fluid {
     display: table;
   }
-}
-
-.global-header .block p.home-subtitle {
-  font-size: 26px;
 }
 
 .churabana-photo {
@@ -494,7 +476,14 @@ header .header-contact {
   .image_heading {
     font-size: 28px;
   }
-  .global-header .block p.home-subtitle {
-    font-size: 18px;
+  .global-header .block p {
+    font-size: 16px;
+  }
+  .section-title h2,
+  .teacher-name {
+    font-size: 20px;
+  }
+  .price-highlight {
+    font-size: 20px;
   }
 }
