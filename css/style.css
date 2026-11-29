@@ -205,6 +205,17 @@ header .navbar-default .navbar-nav li a {
   }
 }
 
+/* 洋裁教室 has no photo beside the text: shrink the block to its text and centre it */
+@media only screen and (min-width: 500px) {
+  #CrayonContent {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
 /*****************
 **** CONTACT *****
 ******************/
