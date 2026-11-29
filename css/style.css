@@ -348,6 +348,19 @@ footer a:hover {
   float: right;
 }
 
+/* 404 page */
+.not-found .container {
+  margin: 10px auto;
+  max-width: 600px;
+  text-align: center;
+}
+.not-found h1 {
+  margin: 30px 0;
+  font-size: 4em;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
 /* Phones and small tablets */
 @media (max-width: 767px) {
   /* Logo and menu button on one row, vertically centred; phone number below */
