@@ -90,7 +90,7 @@ header .navbar-default .navbar-nav li a {
   margin: 0;
 }
 #intro .block p {
-  color: #7B7B7B;
+  color: #595959;
   padding-top: 20px;
 }
 #intro .section-title {
@@ -222,12 +222,10 @@ header .navbar-default .navbar-nav li a {
   text-align: center;
 }
 .global-header .block h1 {
-  font-weight: 100;
-  font-size: 45px;
-  letter-spacing: 6px;
-  padding-bottom: 15px;
-  margin-top: 0;
-  text-transform: capitalize;
+  /* Page title in the banner: size comes from .image_heading */
+  color: inherit;
+  line-height: inherit;
+  margin: 0;
 }
 .global-header .block p {
   font-size: 16px;
@@ -332,7 +330,7 @@ footer a:hover {
 }
 .mobile-phone span {
   font-size: 13px;
-  color: #777;
+  color: #666;
 }
 
 /* Header: centre the nav block on tablet/desktop only */
