@@ -30,13 +30,13 @@ a:active {
 }
 /* Red notice on the Netlify dev preview only */
 .dev-banner {
-  font-size: larger;
+  margin: 0;
+  padding: 4px 10px;
+  border-bottom: 2px solid green;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 700;
   color: red;
-  font-weight: bolder;
-  margin: auto;
-  width: 50%;
-  border: 3px solid green;
-  padding: 10px;
   text-align: center;
 }
 
@@ -214,18 +214,27 @@ header .navbar-default .navbar-nav li a {
 /*--
 	wrapper-contact Start
 --*/
+/* Icon hangs in the left gutter; wrapped lines align with the text */
 .address-block li {
+  position: relative;
   margin-bottom: 20px;
+  padding-left: 35px;
 }
 .address-block .note {
   display: block;
   font-size: 14px;
-  margin-left: 35px;
 }
 .address-block li i {
-  margin-right: 15px;
-  font-size: 20px;
+  position: absolute;
+  left: 0;
+  top: 0;
   width: 20px;
+  font-size: 20px;
+  line-height: inherit;
+  text-align: center;
+}
+.nowrap {
+  white-space: nowrap;
 }
 /***********************
 **** IMAGE HEADERS *****
