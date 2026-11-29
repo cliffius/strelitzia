@@ -6,10 +6,6 @@
   p {
     font-size: 13px;
   }
-  header .navbar-default .navbar-toggle {
-    margin-top: 20px;
-    margin-bottom: 20px;
-  }
 }
 @media only screen and (max-width: 499px) {
   #service {
