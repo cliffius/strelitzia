@@ -8,11 +8,12 @@
 
   gtag('config', 'G-YCV4W8TL3V');
 
-  // Count taps on phone-number links as a GA4 event
+  // Count taps on phone-number and map links as GA4 events
   document.addEventListener('click', function (e) {
-    var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+    var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="https://www.google.com/maps"]');
     if (link) {
-      gtag('event', 'phone_call_click', { link_url: link.getAttribute('href'), page_path: location.pathname });
+      var name = link.getAttribute('href').indexOf('tel:') === 0 ? 'phone_call_click' : 'map_click';
+      gtag('event', name, { link_url: link.getAttribute('href'), page_path: location.pathname });
     }
   });
 </script>
