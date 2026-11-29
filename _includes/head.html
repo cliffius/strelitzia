@@ -28,7 +28,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 
 <!-- Social sharing (LINE, Facebook, X) -->
-<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="ブライダル工房ストレリチア">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
@@ -62,7 +62,7 @@
 {% endif %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-{% if jekyll.environment == 'stage' or page.noindex %}
+{% if jekyll.environment == 'stage' %}
 <meta name="robots" content="noindex" />
 {% endif %}
 
@@ -79,4 +79,3 @@
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script>window.jQuery || document.write('<script src="{{ site.baseurl }}/js/vendor/jquery-3.7.1.min.js"><\/script>')</script>
 <script src="{{ site.baseurl }}/js/bootstrap.min.js"></script>
-<script src="{{ site.baseurl }}/js/main.js"></script>

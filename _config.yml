@@ -8,14 +8,4 @@ url: "https://strelitzia-okinawa.com" # the base hostname & protocol for your si
 # Build settings
 markdown: kramdown
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
-
-# Old bridal/blog content: kept but hidden from search engines
-defaults:
-  - scope:
-      path: ""
-      type: posts
-    values:
-      sitemap: false
-      noindex: true
