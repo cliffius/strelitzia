@@ -7,13 +7,21 @@
   gtag('js', new Date());
 
   gtag('config', 'G-YCV4W8TL3V');
+
+  // Count taps on phone-number links as a GA4 event
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (link) {
+      gtag('event', 'phone_call_click', { link_url: link.getAttribute('href'), page_path: location.pathname });
+    }
+  });
 </script>
 {% endif %}
 
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-<meta name="description" content="">
+<meta name="description" content="{% if page.description %}{{ page.description | strip_newlines | strip }}{% else %}{{ site.description | strip_newlines | strip }}{% endif %}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% if jekyll.environment == 'stage' %}
