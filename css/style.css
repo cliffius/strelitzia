@@ -352,21 +352,41 @@ footer a:hover {
 
 /* Phones and small tablets */
 @media (max-width: 767px) {
-  /* Logo and menu button on one row */
+  /* Logo and menu button on one row, vertically centred; phone number below */
   header {
     padding: 10px 0;
   }
+  header .navbar-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header .navbar-header::before,
+  header .navbar-header::after {
+    display: none; /* Bootstrap clearfix, not needed with flex */
+  }
+  header .navbar-header > div:first-of-type {
+    order: 1;
+  }
+  header .navbar-default .navbar-toggle {
+    order: 2;
+    float: none;
+    margin: 0 15px 0 0;
+  }
+  header .navbar-header .mobile-phone {
+    order: 3;
+    flex-basis: 100%;
+  }
   header .navbar-brand {
-    padding: 12px 15px;
+    float: none;
+    display: block;
     height: auto;
+    padding: 10px 15px;
   }
   header .navbar-brand img {
     width: 220px;
     height: auto;
-  }
-  header .navbar-default .navbar-toggle {
-    margin-top: 12px;
-    margin-bottom: 0;
   }
   /* Fixed backgrounds don't work on phones (and iOS ignores them) */
   .global-header,
